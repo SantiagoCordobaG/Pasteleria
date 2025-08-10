@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pasteleria con amor</title>
+  <style>
+    /* Reset básico */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Header */
+    header {
+      background-color: #f8c8d8; /* rosado clarito */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: #333;
+    }
+
+    /* Menú desplegable */
+    nav {
+      position: relative;
+    }
+
+    .menu-button {
+      background: none;
+      border: 2px solid seagreen;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      padding: 8px 12px;
+    }
+
+    .dropdown {
+      position: absolute;
+      top: 100%;
+      right: 0;
+      background-color: white;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      min-width: 120px;
+      z-index: 10;
+      display: none;
+    }
+    .dropdown a {
+      display: block;
+      padding: 8px 12px;
+      text-decoration: none;
+      color: #333;
+    }
+
+    .dropdown a:hover {
+      background-color: #f8c8d8;
+    }
+
+    nav:hover .dropdown {
+      display: block;
+    }
+
+    /* Contenedor principal */
+    main {
+      padding: 20px;
+    }
+
+    /* Título sección */
+    h2 {
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    /* Carrusel horizontal simple */
+    .carousel {
+      display: flex;
+      overflow-x: auto;
+      gap: 10px;
+      padding-bottom: 10px;
+      scroll-behavior: smooth;
+
+    }
+
+    .carousel::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .carousel::-webkit-scrollbar-thumb {
+      background-color: #f8c8d8;
+      border-radius: 3px;
+    }
+
+    .producto {
+      min-width: 150px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      padding: 10px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .producto img {
+      width: 100%;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 5px;
+      margin-bottom: 5px;
+    }
+
+    /* Botones */
+    .btn {
+      background-color: #f8c8d8;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      color: #333;
+      border-radius: 5px;
+      font-weight: bold;
+      margin-top: 10px;
+      display: inline-block;
+      text-decoration: none;
+
+      transition: background-color 0.5s ease;
+
+    }
+
+    .btn:hover {
+      background-color: #f43675;
+      color: white;
+    }
+
+    /* Botón WhatsApp */
+    .btn-whatsapp {
+      background-color: #25d366;
+      color: white !important;
+      padding: 10px;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #128c7e;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #f8c8d8;
+      text-align: center;
+      padding: 15px 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Vainilla </div>
+
+  <nav>
+    <button class="menu-button" aria-haspopup="true" aria-expanded="false">Menu</button>
+    <div class="dropdown" role="menu">
+      <a href="#yogures" role="menuitem">Yogures</a>
+      <a href="#galletas" role="menuitem">Galletas</a>
+    </div>
+  </nav>
+
+  <a
+    href="https://wa.me/573108974268"
+    target="_blank"
+    rel="noopener"
+    class="btn btn-whatsapp"
+  >
+    WhatsApp
+  </a>
+</header>
+
+<main>
+  <section id="yogures">
+    <h2>Lacteos</h2>
+    <div class="carousel">
+      <div class="producto">
+        <img src="img/Yogurt_mora.jpg" alt="Yogur Natural" />
+        <div>Mora</div>
+      </div>
+      <div class="producto">
+        <img src="img/Kumis.jpg" alt="Yogur con frutas" />
+        <div>Mora</div>
+      </div>
+      
+    </div>
+    <a href="yogures.html" class="btn">Ver más</a>
+  </section>
+
+  <section id="galletas" style="margin-top: 40px;">
+    <h2>Galletas</h2>
+    <div class="carousel">
+      <div class="producto">
+        <img src="img/Galleta_ejemplo.jpeg" alt="Galleta clásica" />
+        <div>Clásica</div>
+      </div>
+      
+    </div>
+    <a href="galletas.html" class="btn">Ver más</a>
+  </section>
+</main>
+
+<footer>
+  <a
+    href="https://wa.me/573108974268"
+    target="_blank"
+    rel="noopener"
+    class="btn btn-whatsapp"
+  >
+    Contáctanos por WhatsApp
+  </a>
+</footer>
+
+</body>
+</html>
